@@ -1,0 +1,18 @@
+{
+ "python": "3.9.13",
+ "plataforma": "Windows-10-10.0.26300-SP0",
+ "numpy": "1.26.4",
+ "pandas": "2.3.3",
+ "scikit_learn": "1.6.1",
+ "scipy": "1.13.1",
+ "geopandas": "1.0.1",
+ "libpysal": "4.8.1",
+ "matplotlib": "3.9.4",
+ "hdbscan": "hdbscan 0.8.x",
+ "semilla": 20261128,
+ "sha256_fuente": "35ec0840afa486992fa552a5762fd19eed332b06a2f1d0ea58af73c95bf6fd71",
+ "huella_silver": "b527a4c3da889fe127e4cd3e84cd8c3b2117f9069544d9400957384cefe7b4ad",
+ "hash_protocolo": "228b3fdcedbaa2acc4397f1d5304b55fdc30dfb503086f4467292e7f8a76eba7",
+ "fuente_poblacion": "aproximación (densidad INEI 2020 × trayectoria departamental)",
+ "ejecutado": "2026-12-12T19:58:36"
+}

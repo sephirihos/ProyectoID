@@ -1,0 +1,198 @@
+{
+ "seed": 20261128,
+ "w_years": 5,
+ "w_season_grid": [
+  4,
+  8,
+  12
+ ],
+ "dev_cuts": [
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020
+ ],
+ "sel_cuts": [
+  2021,
+  2022
+ ],
+ "test_cuts": [
+  2023
+ ],
+ "budget": 12,
+ "n_boot_search": 30,
+ "n_boot": 200,
+ "corr_max": 0.9,
+ "knn_k": 6,
+ "filtros": {
+  "min_cobertura": 0.5,
+  "min_grupos": 2,
+  "max_grupos": 15,
+  "max_share": 0.9
+ },
+ "criterios": {
+  "silhouette_comun": [
+   "max",
+   0.1
+  ],
+  "davies_bouldin_comun": [
+   "min",
+   0.05
+  ],
+  "cobertura": [
+   "max",
+   0.15
+  ],
+  "ari_boot": [
+   "max",
+   0.15
+  ],
+  "jaccard_medio": [
+   "max",
+   0.15
+  ],
+  "ganancia_eps2": [
+   "max",
+   0.3
+  ],
+  "tiempo_s": [
+   "min",
+   0.1
+  ]
+ },
+ "umbral_jaccard": 0.75,
+ "umbral_conciliacion": 0.95,
+ "w_season": 12,
+ "representaciones": {
+  "R1": [
+   "log_inc"
+  ],
+  "R2": [
+   "log_inc",
+   "persist_t",
+   "persist_win",
+   "conc_win",
+   "var_interanual"
+  ],
+  "R3": [
+   "log_inc",
+   "wlag_log_inc",
+   "wlag_persist_win"
+  ],
+  "R4": [
+   "log_inc",
+   "persist_t",
+   "persist_win",
+   "conc_win",
+   "var_interanual",
+   "wlag_log_inc",
+   "wlag_persist_win"
+  ]
+ },
+ "finalistas": [
+  {
+   "rep": "R1",
+   "alg": "DBSCAN",
+   "hp_id": 10,
+   "hp": {
+    "min_samples": 20,
+    "eps": 0.08360950879979236,
+    "q": 0.65
+   }
+  },
+  {
+   "rep": "R1",
+   "alg": "HDBSCAN",
+   "hp_id": 7,
+   "hp": {
+    "min_cluster_size": 25,
+    "min_samples": 5
+   }
+  },
+  {
+   "rep": "R1",
+   "alg": "KMeans",
+   "hp_id": 0,
+   "hp": {
+    "k": 2
+   }
+  },
+  {
+   "rep": "R2",
+   "alg": "KMeans",
+   "hp_id": 8,
+   "hp": {
+    "k": 10
+   }
+  },
+  {
+   "rep": "R3",
+   "alg": "DBSCAN",
+   "hp_id": 8,
+   "hp": {
+    "min_samples": 20,
+    "eps": 0.4420093085026311,
+    "q": 0.35
+   }
+  },
+  {
+   "rep": "R3",
+   "alg": "HDBSCAN",
+   "hp_id": 9,
+   "hp": {
+    "min_cluster_size": 40,
+    "min_samples": 5
+   }
+  },
+  {
+   "rep": "R3",
+   "alg": "KMeans",
+   "hp_id": 7,
+   "hp": {
+    "k": 9
+   }
+  },
+  {
+   "rep": "R4",
+   "alg": "HDBSCAN",
+   "hp_id": 4,
+   "hp": {
+    "min_cluster_size": 15,
+    "min_samples": 1
+   }
+  },
+  {
+   "rep": "R4",
+   "alg": "KMeans",
+   "hp_id": 8,
+   "hp": {
+    "k": 10
+   }
+  }
+ ],
+ "elegida": {
+  "rep": "R3",
+  "alg": "HDBSCAN",
+  "hp": {
+   "min_cluster_size": 40,
+   "min_samples": 5
+  }
+ },
+ "atributos_retenidos": [
+  "log_inc",
+  "persist_t",
+  "persist_win",
+  "conc_win",
+  "var_interanual",
+  "wlag_log_inc",
+  "wlag_persist_win"
+ ],
+ "atributos_descartados": [],
+ "fuente_poblacion": "aproximación (densidad INEI 2020 × trayectoria departamental)",
+ "sha256_fuente": "35ec0840afa486992fa552a5762fd19eed332b06a2f1d0ea58af73c95bf6fd71",
+ "huella_silver": "b527a4c3da889fe127e4cd3e84cd8c3b2117f9069544d9400957384cefe7b4ad",
+ "hdbscan": "hdbscan 0.8.x",
+ "congelado": "2026-12-12T19:58:07"
+}

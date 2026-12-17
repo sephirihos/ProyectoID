@@ -1,0 +1,7 @@
+etapa,motivo,registros
+0. Bronze,Registros ingresados,1029421
+1. Formato,Ubigeo ausente o con formato inválido,0
+1. Formato,Año ausente o fuera de rango,0
+1. Formato,Semana ausente o fuera de 1–53,0
+2. Conciliación,Ubigeo no conciliable con la cartografía,0
+3. Definición de caso,Sospechosos (campo no disponible en la fuente abierta),0

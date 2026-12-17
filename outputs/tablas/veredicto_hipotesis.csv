@@ -1,0 +1,6 @@
+hipotesis,criterio,evidencia,estado
+HE1,≥ 95 % de casos conciliados; exclusiones documentadas; reproducción exacta,conciliación 100.00% (directa 97.85%); reproducción = True,Respaldada
+HE2,Sin fuga (pruebas automáticas) y |r| < 0.90 entre retenidos,pruebas de fuga = True; |r| máx = 0.775; descartados: ninguno,Respaldada
+HE3,≥ 2 configuraciones no dominadas en selección,7 de 9 finalistas no dominados (22 entre todas las válidas),Respaldada
+HE4,"R4 − R1 (HDBSCAN) > 0 en ARI y ε² t+1, IC 95 % excluye 0, en ambas ventanas de selección y en prueba","HDBSCAN: selección {'ARI': False, 'ε² t+1': False}; prueba {'ARI': False, 'ε² t+1': True} | complementario: KMeans: sel {'ARI': False, 'ε² t+1': True}, prueba {'ARI': False, 'ε² t+1': True}; DBSCAN: sel {'ARI': False, 'ε² t+1': False}, prueba {'ARI': False, 'ε² t+1': False}",No respaldada
+HE5,ε² perfil > ε² referencia por cuantiles en t+1 reservado y Jaccard medio ≥ 0.75,"ε² 0.203 vs 0.287 (ganancia IC95 [-0.168, -0.016]); Jaccard 0.035",No respaldada
